@@ -1,0 +1,306 @@
+*{
+  margin: 0;
+  box-sizing: border-box;
+}
+ 
+/* First Page */
+
+body{
+  background-color:#F0F0F0 ;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+.body-div-1{
+  position: absolute;
+  left: 600px;
+  width: 650px;
+  background-color:#F3E5D8;
+  border-radius: 6px;
+  display: flex;
+  justify-content: center;
+}
+
+.child-of-body-div{
+  width: 450px;
+  background-color: #FFFFFF;
+  border-radius:10px;
+  margin: 40px 1px;
+}
+
+.last-main-div{
+  width: 400px;
+  margin:17px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin: 20px 25px;
+}
+ img{
+  border-radius: 5px;
+ }
+
+ h1{
+  font-size: 30px;
+  margin: 20px auto;
+  font-family: serif;
+ }
+
+
+ .Preparation {
+  width:100% ;
+  height: 120px;
+  background-color:#FFF7FC ;
+  margin: 15px;
+  margin-left: -2px;
+  line-height: 25px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+ }
+
+ #Simpes{
+  margin-left:0;
+ }
+
+ .same{
+  margin-left:-5px;
+ }
+ #same{
+  margin-bottom: 5px;
+  margin-left: 13px;
+  color: #571D36;
+  font-weight: bold;
+  font-size: 19px;
+  font-family: sans-serif;
+ }
+ ::marker{
+  color: #571D36;
+  font-size: 14px;
+ }
+
+
+#paragraph{
+  font-family:sans-serif;
+  font-size: 15px;
+}
+
+b{
+  font-size: 16px;
+  margin-left: 14px;
+}
+
+#ingredi,#instru,#nutriti{
+  color: #6D3D36;
+  font-family:sans-serif;
+  margin: 9px 0;
+}
+ 
+h2+ul li{
+  margin:10px -20px;
+  font-family:cursive;
+}
+
+span{
+  margin-left: 5px;
+}
+
+hr{
+  margin: 13px;
+}
+
+h2 + ol li{
+  font-family:sans-serif;
+  line-height: 20px;
+  font-size: 14px;
+  margin-left: -22px;
+}
+
+h2 + ol li::marker{
+  font-size: 16px;
+  font-weight: bold;
+}
+
+ol li b{
+  font-size: 14px;
+  margin-left:2px;
+}
+
+table tbody tr{
+  border-bottom: 1px solid #ddd;
+  line-height: 40px;
+  display: flex;
+ }
+
+ tbody tr:last-child{
+  border-bottom: none;
+ }
+
+ tbody tr td:nth-last-of-type(1){
+  margin: 0 auto;
+  
+ }
+
+ #kcal{
+  margin-left: 140px;
+ }
+ #og{
+  margin-left: 157px;
+ }
+
+#g{
+ margin-left: 148px;
+ }
+
+
+ /* Second Page */
+
+ /* body{
+  background-color:#F0F0F0 ;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  top: 10px;
+} */
+.body-div-2{
+  position: absolute;
+  z-index: 1;
+  left: 200px;
+  top: 288px;
+  width: 650px;
+  background-color:#F3E5D8;
+  border-radius: 6px;
+  display: flex;
+  justify-content: center;
+}
+
+.child-of-body-div{
+  width: 450px;
+  background-color: #FFFFFF;
+  border-radius:10px;
+  margin: 40px 1px;
+}
+
+.last-main-div{
+  width: 400px;
+  margin:17px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin: 20px 25px;
+}
+ img{
+  border-radius: 5px;
+ }
+
+ h1{
+  font-size: 30px;
+  margin: 20px auto;
+  font-family: serif;
+ }
+
+
+ .Preparation {
+  width:100% ;
+  height: 120px;
+  background-color:#FFF7FC ;
+  margin: 15px;
+  margin-left: -2px;
+  line-height: 25px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+ }
+
+ #Simpes{
+  margin-left:0;
+ }
+
+ .same{
+  margin-left:-5px;
+ }
+ #same{
+  margin-bottom: 5px;
+  margin-left: 13px;
+  color: #571D36;
+  font-weight: bold;
+  font-size: 19px;
+  font-family: sans-serif;
+ }
+ ::marker{
+  color: #571D36;
+  font-size: 14px;
+ }
+
+
+#paragraph{
+  font-family:sans-serif;
+  font-size: 15px;
+}
+
+b{
+  font-size: 16px;
+  margin-left: 14px;
+}
+
+#ingredi,#instru,#nutriti{
+  color: #6D3D36;
+  font-family:sans-serif;
+  margin: 9px 0;
+}
+ 
+h2+ul li{
+  margin:10px -20px;
+  font-family:cursive;
+}
+
+span{
+  margin-left: 5px;
+}
+
+hr{
+  margin: 13px;
+}
+
+h2 + ol li{
+  font-family:sans-serif;
+  line-height: 20px;
+  font-size: 14px;
+  margin-left: -22px;
+}
+
+h2 + ol li::marker{
+  font-size: 16px;
+  font-weight: bold;
+}
+
+ol li b{
+  font-size: 14px;
+  margin-left:2px;
+}
+
+table tbody tr{
+  border-bottom: 1px solid #ddd;
+  line-height: 40px;
+  display: flex;
+ }
+
+ tbody tr:last-child{
+  border-bottom: none;
+ }
+
+ tbody tr td:nth-last-of-type(1){
+  margin: 0 auto;
+  
+ }
+
+ #kcal{
+  margin-left: 140px;
+ }
+ #og{
+  margin-left: 157px;
+ }
+
+#g{
+ margin-left: 148px;
+ }
